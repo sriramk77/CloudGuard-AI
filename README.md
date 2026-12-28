@@ -1,1 +1,2 @@
 # CloudGuard-AI
+CloudGuard AI is an intelligent application that uses Artificial Intelligence and Machine Learning to monitor cloud servers and detect unusual activities. It analyzes CPU usage, RAM consumption, disk utilization and network traffic to identify abnormal patterns. The system generates automatic alerts whenever anomalies are detected and displays server performance through a user-friendly dashboard. It helps improve server reliability, reduce manual monitoring and identify potential problems early.
